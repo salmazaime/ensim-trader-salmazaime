@@ -3151,6 +3151,76 @@
         "tester": 19231.51,
         "random_seller": 18005.8
       }
+    },
+    {
+      "run_at": "2026-12-02T16:39:07Z",
+      "market_tick": 401,
+      "registered": true,
+      "money": 13078.96,
+      "holdings": {
+        "A": 779.0,
+        "B": 100.0,
+        "C": 2301.3
+      },
+      "decision": {
+        "A": -0.394,
+        "B": 0.493,
+        "C": -1.0
+      },
+      "details": {
+        "A": {
+          "signal": -0.394,
+          "z": 0.394,
+          "mean": 5.3247,
+          "std": 0.2571,
+          "price": 5.4259,
+          "reason": "sell: price 5.426 is +0.39 std from its 20-tick mean 5.325",
+          "final": -0.394
+        },
+        "B": {
+          "signal": 0.493,
+          "z": -0.493,
+          "mean": 12.684,
+          "std": 0.1351,
+          "price": 12.6174,
+          "reason": "buy: price 12.617 is -0.49 std from its 20-tick mean 12.684",
+          "final": 0.493
+        },
+        "C": {
+          "signal": -1.0,
+          "z": 1.113,
+          "mean": 1.0029,
+          "std": 0.1443,
+          "price": 1.1635,
+          "reason": "sell: price 1.163 is +1.11 std from its 20-tick mean 1.003",
+          "final": -1.0
+        }
+      },
+      "leaderboard": {
+        "taharachedi": 22519.59,
+        "gaspard": 21814.8,
+        "salmazaime": 21245.04,
+        "joel": 20661.49,
+        "mayahamdy": 20557.82,
+        "molivier": 20549.53,
+        "lodesthard": 20543.53,
+        "eric-lefebvre": 20521.43,
+        "paul_transon": 20438.12,
+        "franck": 20392.7,
+        "baha_affes": 20301.62,
+        "clement": 20262.15,
+        "ismail_achibat": 20233.36,
+        "adamhassen": 20231.05,
+        "omar-elmoujahid": 20228.14,
+        "hendzormati": 20187.02,
+        "random_trader": 20183.04,
+        "random_buyer": 20182.03,
+        "warren": 20146.29,
+        "aziz": 20107.91,
+        "e2606220": 19993.79,
+        "tester": 19299.41,
+        "random_seller": 18005.8
+      }
     }
   ]
 }
