@@ -6161,6 +6161,76 @@
         "random_seller": 18005.8,
         "lodesthard": 17700.27
       }
+    },
+    {
+      "run_at": "2026-12-20T01:44:15Z",
+      "market_tick": 444,
+      "registered": true,
+      "money": 8734.0,
+      "holdings": {
+        "A": 0.0,
+        "B": 871.7,
+        "C": 2088.9
+      },
+      "decision": {
+        "A": -1.0,
+        "B": -1.0,
+        "C": 0.546
+      },
+      "details": {
+        "A": {
+          "signal": -1.0,
+          "z": 1.179,
+          "mean": 5.1563,
+          "std": 0.3514,
+          "price": 5.5707,
+          "reason": "sell: price 5.571 is +1.18 std from its 20-tick mean 5.156",
+          "final": -1.0
+        },
+        "B": {
+          "signal": -1.0,
+          "z": 1.769,
+          "mean": 11.3772,
+          "std": 0.1116,
+          "price": 11.5746,
+          "reason": "sell: price 11.575 is +1.77 std from its 20-tick mean 11.377",
+          "final": -1.0
+        },
+        "C": {
+          "signal": 0.546,
+          "z": -0.546,
+          "mean": 0.8197,
+          "std": 0.1539,
+          "price": 0.7356,
+          "reason": "buy: price 0.736 is -0.55 std from its 20-tick mean 0.820",
+          "final": 0.546
+        }
+      },
+      "leaderboard": {
+        "taharachedi": 24192.12,
+        "gaspard": 23822.91,
+        "mayahamdy": 22389.12,
+        "paul_transon": 22143.1,
+        "eric-lefebvre": 21971.43,
+        "baha_affes": 21694.52,
+        "joel": 21321.0,
+        "molivier": 20872.37,
+        "franck": 20860.02,
+        "e2606220": 20708.77,
+        "omar-elmoujahid": 20652.05,
+        "salmazaime": 20360.21,
+        "clement": 19949.02,
+        "adamhassen": 19685.76,
+        "random_trader": 19627.42,
+        "hendzormati": 18943.97,
+        "ismail_achibat": 18857.73,
+        "random_buyer": 18818.23,
+        "tester": 18694.39,
+        "warren": 18312.36,
+        "aziz": 18231.79,
+        "random_seller": 18005.8,
+        "lodesthard": 17911.87
+      }
     }
   ]
 }
