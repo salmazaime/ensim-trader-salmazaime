@@ -8191,6 +8191,76 @@
         "random_seller": 18005.8,
         "random_trader": 17679.87
       }
+    },
+    {
+      "run_at": "2026-12-27T09:57:22Z",
+      "market_tick": 473,
+      "registered": true,
+      "money": 10135.57,
+      "holdings": {
+        "A": 1956.2,
+        "B": 0.0,
+        "C": 2438.7
+      },
+      "decision": {
+        "A": 0.656,
+        "B": -1.0,
+        "C": -1.0
+      },
+      "details": {
+        "A": {
+          "signal": 0.656,
+          "z": -0.656,
+          "mean": 4.5897,
+          "std": 0.2477,
+          "price": 4.4273,
+          "reason": "buy: price 4.427 is -0.66 std from its 20-tick mean 4.590",
+          "final": 0.656
+        },
+        "B": {
+          "signal": -1.0,
+          "z": 1.072,
+          "mean": 12.9787,
+          "std": 0.3971,
+          "price": 13.4043,
+          "reason": "sell: price 13.404 is +1.07 std from its 20-tick mean 12.979",
+          "final": -1.0
+        },
+        "C": {
+          "signal": -1.0,
+          "z": 1.235,
+          "mean": 0.657,
+          "std": 0.0925,
+          "price": 0.7712,
+          "reason": "sell: price 0.771 is +1.24 std from its 20-tick mean 0.657",
+          "final": -1.0
+        }
+      },
+      "leaderboard": {
+        "taharachedi": 26784.01,
+        "gaspard": 26128.22,
+        "paul_transon": 24599.46,
+        "mayahamdy": 24223.33,
+        "franck": 23702.12,
+        "baha_affes": 23700.12,
+        "eric-lefebvre": 23632.92,
+        "joel": 22966.91,
+        "molivier": 22771.71,
+        "omar-elmoujahid": 22406.58,
+        "clement": 22346.71,
+        "e2606220": 22199.61,
+        "ismail_achibat": 21698.94,
+        "adamhassen": 21555.47,
+        "salmazaime": 20677.0,
+        "lodesthard": 20406.11,
+        "hendzormati": 19851.48,
+        "random_buyer": 19444.63,
+        "warren": 18621.03,
+        "aziz": 18411.85,
+        "tester": 18121.13,
+        "random_seller": 18005.8,
+        "random_trader": 17551.04
+      }
     }
   ]
 }
